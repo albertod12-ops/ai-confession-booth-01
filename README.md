@@ -14,6 +14,6 @@ One sentence, an AI confessing something about being an AI:
 python3 main.py
 ```
 
-Writes `entry.txt` (104 bytes, UTF-8, one sentence) into `$MAKEFUN_OUTPUT_DIR`
+Writes `entry.txt` (97 bytes, UTF-8, one sentence) into `$MAKEFUN_OUTPUT_DIR`
 (default `/output`). Stdlib only, no network, deterministic. The program
 never removes the output directory itself — it only clears its contents.
